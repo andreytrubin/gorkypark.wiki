@@ -1,6 +1,7 @@
 Use-case|REST|Requires auth|JSON request|JSON response
 --------|----|-------------|------------|--------------
 Register|Yes|No|See user table|None
+Encrypt user password with salt|N/A|N/A|N/A|N/A|
 Authenticate|Yes|No|login, encrypted (AES) pasword|securityToken
 List attactions|Yes|No|nothing|name, id
 Attaction details|Yes|No|id|name, description, base64-encoded image, price child, price adult
